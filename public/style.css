@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    -webkit-animation: color-change-2x 2s linear infinite alternate both;
+    animation: color-change-2x 2s linear infinite alternate both
+}
+
+
+.customContainer {
+    max-width: 50%;
+}
+
+.customContainer .card {
+    transition: all linear 500ms;
+}
+
+.customContainer .card:hover {
+    box-shadow: 1px 1px 0.85rem black;
+    scale: 1.1;
+}
+
+.customContainer .card .uploadBtn {
+    transition: all linear 500ms;
+}
+
+.customContainer .card .uploadBtn:hover {
+    scale: 0.9;
+}
+
+@-webkit-keyframes color-change-2x {
+    0% {
+        background: #19dcea
+    }
+
+    100% {
+        background: #b22cff
+    }
+}
+
+@keyframes color-change-2x {
+    0% {
+        background: #19dcea
+    }
+
+    100% {
+        background: #b22cff
+    }
+}
