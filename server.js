@@ -1,7 +1,7 @@
 import express from "express";
 import multer from "multer";
 import path from "path";
-
+import { v4 as uuid } from "uuid";
 let app = express();
 // setting ViewEngine
 app.set('view engine', 'ejs')
@@ -15,7 +15,8 @@ const storage = multer.diskStorage({
     },
     filename: function (req, file, cb) {
         //unique FileName
-        cb(null, (Math.floor(Math.random() * 1000), file.originalname));
+        const random = uuid();
+        cb(null, random + file.originalname);
     }
 })
 const upload = multer({ storage: storage })
